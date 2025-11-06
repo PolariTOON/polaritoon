@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+	<style>
+		@media (prefers-reduced-motion: reduce) {
+			#transform {
+				display: contents;
+			}
+		}
+	</style>
+	<linearGradient id="gradient" x1="498.516" y1="-280.415" x2="1421.484" y2="1360.415" gradientUnits="userSpaceOnUse">
+		<stop offset="0%" stop-color="#0f0"/>
+		<stop offset="100%" stop-color="#00f"/>
+	</linearGradient>
+	<pattern id="pattern" x="-165" y="-585" width="2250" height="150" patternUnits="userSpaceOnUse">
+		<g id="transform">
+			<animateTransform attributeType="XML" attributeName="transform" type="translate" from="0 0" to="0 150" dur="75s" repeatCount="indefinite"/>
+			<rect x="0" y="-195" width="2250" height="90" fill="#fff"/>
+			<rect x="0" y="-45" width="2250" height="90" fill="#fff"/>
+			<rect x="0" y="105" width="2250" height="90" fill="#fff"/>
+		</g>
+	</pattern>
+	<mask id="mask" x="0" y="0" width="1920" height="1080" maskUnits="userSpaceOnUse">
+		<rect x="0" y="0" width="1920" height="1080" fill="#000"/>
+		<rect x="-165" y="-585" width="2250" height="2250" fill="url(#pattern)"/>
+		<rect x="-165" y="-585" width="2250" height="2250" fill="url(#pattern)" transform="rotate(120 960 540)"/>
+		<rect x="-165" y="-585" width="2250" height="2250" fill="url(#pattern)" transform="rotate(240 960 540)"/>
+		<rect x="910" y="390" width="100" height="300" fill="#fff"/>
+		<rect x="910" y="390" width="100" height="300" fill="#fff" transform="rotate(120 960 540)"/>
+		<rect x="910" y="390" width="100" height="300" fill="#fff" transform="rotate(240 960 540)"/>
+	</mask>
+	<symbol id="hexagon">
+		<polygon points="
+			63.094,40
+			51.547,20
+			28.453,20
+			16.906,40
+			28.453,60
+			51.547,60
+		"/>
+	</symbol>
+	<symbol id="brand" viewBox="0 0 256 256" width="256" height="256" stroke-width="4" stroke-linejoin="round">
+		<use href="#hexagon" x="88" y="88" fill="#c0c0c0"/>
+		<g stroke="#000">
+			<use href="#hexagon" x="122.641" y="68" fill="#ffffc0"/>
+			<use href="#hexagon" x="88" y="48" fill="#ffc0c0"/>
+			<use href="#hexagon" x="53.359" y="68" fill="#ffc0ff"/>
+			<use href="#hexagon" x="53.359" y="108" fill="#c0c0ff"/>
+			<use href="#hexagon" x="88" y="128" fill="#c0ffff"/>
+			<use href="#hexagon" x="122.641" y="108" fill="#c0ffc0"/>
+		</g>
+	</symbol>
+	<rect x="0" y="0" width="1920" height="1080" fill="url(#gradient)"/>
+	<rect x="0" y="0" width="1920" height="1080" fill="#f00" fill-opacity="20%" mask="url(#mask)"/>
+	<use href="#brand" x="704" y="284" width="512" height="512"/>
+</svg>
